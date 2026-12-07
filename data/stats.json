@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:42:12+00:00",
+  "generated_at": "2026-12-07T17:48:47+00:00",
   "total": 384,
   "counts": {
     "llm-apis": 70,
@@ -48,9 +48,8 @@
       "broken": 2
     },
     "free-tiers": {
-      "active": 88,
-      "degraded": 1,
-      "broken": 1
+      "active": 89,
+      "degraded": 1
     },
     "skills": {
       "active": 77,
