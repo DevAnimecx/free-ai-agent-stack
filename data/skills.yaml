@@ -1053,7 +1053,7 @@
   tags: [skill, community, clawhub, security]
   verified: 2026-09-24
   verified_by: "@hidden-gems-import"
-  status: active
+  status: broken
   notes:
     - 841 downloads and 18 installations in the ClawHub registry at check time.
 - id: clawhub-agent-guardrails
@@ -1124,7 +1124,7 @@
   tags: [skill, community, clawhub, engineering]
   verified: 2026-09-24
   verified_by: "@hidden-gems-import"
-  status: active
+  status: broken
   notes:
     - "1,519 downloads and 29 installations in the ClawHub registry at check time."
 - id: clawhub-threat-modeling
@@ -1141,7 +1141,7 @@
   tags: [skill, community, clawhub, security]
   verified: 2026-09-24
   verified_by: "@hidden-gems-import"
-  status: active
+  status: broken
   notes:
     - "1,958 downloads and 54 installations in the ClawHub registry at check time."
 - id: openai-plugins

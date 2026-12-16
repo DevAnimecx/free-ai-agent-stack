@@ -624,7 +624,7 @@
   tags: [visual, low-code, chat-widgets]
   verified: 2026-09-24
   verified_by: "@seed-import"
-  status: broken
+  status: active
 
 - id: activepieces
   name: Activepieces
