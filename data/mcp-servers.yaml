@@ -172,6 +172,27 @@
   status: active
   notes: "Accessibility-tree snapshots use far fewer tokens than screenshot-based browser agents."
 
+- id: moltskin-browser
+  name: Moltskin Browser
+  maintainer: Orlando Liu and contributors
+  description: "Run browser checks in separate local Chromium profiles so an agent can compare a shared page as two signed-in users."
+  install: "uvx --from moltskin moltskin-mcp"
+  transport: [stdio]
+  official: true
+  language: python
+  tools_exposed: 63
+  requires_auth: true
+  auth_type: "Local Moltskin service token, discovered automatically after the desktop app starts."
+  url: https://github.com/yushui2022/Moltskin-Browser
+  clients: [claude, claude-code, cursor, codex]
+  tags: [browser, automation, testing, local]
+  verified: 2026-12-15
+  verified_by: "@yushui2022"
+  status: active
+  notes:
+    - "MIT project with unlimited local profiles. Start the desktop beta first. No vendor signup or credit card is needed for local use."
+    - "An optional hosted model can receive page snapshots and charge for usage."
+
 - id: chrome-devtools-mcp
   name: Chrome DevTools MCP
   maintainer: Google Chrome DevTools team
