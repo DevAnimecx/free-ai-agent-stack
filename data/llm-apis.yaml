@@ -437,6 +437,25 @@
   status: active
   notes: "The single highest-leverage free tool in this list: response caching can stretch a 1,000 req/day quota several-fold."
 
+- id: clod
+  name: CLōD
+  provider: LōD Technologies
+  description: "OpenAI-compatible gateway and remote MCP server that puts text models, image generation and video generation behind one API key, with a daily free allowance and no card at signup."
+  free_limit: "50 requests and 200K tokens/day on free text models; 5 free images and 3 free videos per day; 5 free premium images lifetime"
+  free_limit_tokens_per_day: 200000
+  requires_card: false
+  models: [clod/gemma-4-31b-it, clod/qwen3p5-9b, clod/trinity-mini]
+  modalities: [text, vision, image-gen, video]
+  data_used_for_training: false
+  url: https://clod.io
+  docs_url: https://app.clod.io/docs
+  signup_url: https://app.clod.io
+  tags: [no-card, openai-compatible, gateway, multimodal, image-gen, video, mcp, agents]
+  verified: 2026-12-20
+  verified_by: "@lod-io"
+  status: active
+  notes: "Each free text request allows up to 8,000 input and 2,000 output tokens; free models support tool calls. Free usage resets daily. Remote MCP server at https://api.clod.io/mcp. Pay-as-you-go top-ups start at $5. Free tier details: https://clod.io/free-cheap-ai"
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Tier B — one-time credits and short-lived trials
 # ─────────────────────────────────────────────────────────────────────────────
