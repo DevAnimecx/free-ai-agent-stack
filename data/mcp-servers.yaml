@@ -145,7 +145,7 @@
   requires_auth: true
   auth_type: "GitHub PAT (fine-grained, read-only works)"
   url: https://github.com/github/github-mcp-server
-  stars: 35275
+  stars: 35448
   clients: [claude, claude-code, cursor, vscode, windsurf, zed]
   tags: [git, devops, issues, pull-requests, essential]
   verified: 2026-09-24
@@ -164,7 +164,7 @@
   tools_exposed: 22
   requires_auth: false
   url: https://github.com/microsoft/playwright-mcp
-  stars: 41031
+  stars: 41298
   clients: [claude-code, cursor, vscode, windsurf, cline]
   tags: [browser, automation, testing, scraping, essential]
   verified: 2026-09-24
@@ -184,6 +184,7 @@
   requires_auth: true
   auth_type: "Local Moltskin service token, discovered automatically after the desktop app starts."
   url: https://github.com/yushui2022/Moltskin-Browser
+  stars: 259
   clients: [claude, claude-code, cursor, codex]
   tags: [browser, automation, testing, local]
   verified: 2026-12-15
@@ -203,7 +204,7 @@
   language: typescript
   requires_auth: false
   url: https://github.com/ChromeDevTools/chrome-devtools-mcp
-  stars: 63654
+  stars: 64032
   clients: [claude-code, cursor, vscode]
   tags: [browser, debugging, performance, frontend]
   verified: 2026-09-24
@@ -222,7 +223,7 @@
   auth_type: "Notion internal integration token"
   url: https://github.com/makenotion/notion-mcp-server
   docs_url: https://developers.notion.com/docs/mcp
-  stars: 4748
+  stars: 4757
   clients: [claude, claude-code, cursor, vscode, windsurf]
   tags: [notes, knowledge-base, productivity]
   verified: 2026-09-24
@@ -241,7 +242,7 @@
   requires_auth: true
   auth_type: "Sentry user auth token"
   url: https://github.com/getsentry/sentry-mcp
-  stars: 993
+  stars: 1006
   clients: [claude, claude-code, cursor, vscode]
   tags: [observability, errors, triage, devops]
   verified: 2026-09-24
@@ -259,7 +260,7 @@
   requires_auth: true
   auth_type: "Supabase personal access token"
   url: https://github.com/supabase-community/supabase-mcp
-  stars: 3057
+  stars: 3069
   clients: [claude, claude-code, cursor, vscode, windsurf]
   tags: [database, postgres, backend, essential]
   verified: 2026-09-24
@@ -278,7 +279,7 @@
   requires_auth: true
   auth_type: "Connection string / Atlas API key"
   url: https://github.com/mongodb-js/mongodb-mcp-server
-  stars: 1171
+  stars: 1174
   clients: [claude, claude-code, cursor, vscode]
   tags: [database, nosql, atlas]
   verified: 2026-09-24
@@ -296,7 +297,7 @@
   requires_auth: true
   auth_type: "Redis URL with credentials"
   url: https://github.com/redis/mcp-redis
-  stars: 648
+  stars: 652
   clients: [claude, claude-code, cursor, vscode]
   tags: [cache, database, vector, key-value]
   verified: 2026-09-24
@@ -314,7 +315,7 @@
   requires_auth: true
   auth_type: "Cloudflare OAuth"
   url: https://github.com/cloudflare/mcp-server-cloudflare
-  stars: 4534
+  stars: 4552
   clients: [claude, claude-code, cursor, vscode]
   tags: [cloud, edge, devops, observability]
   verified: 2026-09-24
@@ -350,7 +351,7 @@
   requires_auth: true
   auth_type: "AWS IAM credentials / SSO profile"
   url: https://github.com/awslabs/mcp
-  stars: 10026
+  stars: 10051
   clients: [claude, claude-code, cursor, kiro]
   tags: [cloud, aws, devops]
   verified: 2026-09-24
@@ -369,7 +370,7 @@
   requires_auth: true
   auth_type: "Entra ID (az login)"
   url: https://github.com/microsoft/mcp
-  stars: 3941
+  stars: 3948
   clients: [claude, claude-code, cursor, vscode]
   tags: [cloud, azure, devops]
   verified: 2026-09-24
@@ -388,7 +389,7 @@
   auth_type: "Google Cloud ADC (gcloud auth login)"
   url: https://github.com/googleapis/gcloud-mcp
   docs_url: https://cloud.google.com/sdk/docs
-  stars: 967
+  stars: 971
   clients: [claude, claude-code, cursor, gemini-cli]
   tags: [cloud, gcp, devops]
   verified: 2026-09-24
@@ -406,7 +407,7 @@
   language: go
   requires_auth: false
   url: https://github.com/docker/mcp-gateway
-  stars: 1671
+  stars: 1674
   clients: [claude, claude-code, cursor, vscode]
   tags: [containers, devops, gateway, catalog]
   verified: 2026-09-24
@@ -424,7 +425,7 @@
   requires_auth: true
   auth_type: "kubeconfig context"
   url: https://github.com/Flux159/mcp-server-kubernetes
-  stars: 1621
+  stars: 1622
   clients: [claude, claude-code, cursor]
   tags: [kubernetes, devops, platform]
   verified: 2026-09-24
@@ -442,7 +443,7 @@
   language: go
   requires_auth: false
   url: https://github.com/hashicorp/terraform-mcp-server
-  stars: 1565
+  stars: 1574
   clients: [claude, claude-code, cursor, vscode]
   tags: [iac, terraform, devops]
   verified: 2026-09-24
@@ -460,7 +461,7 @@
   requires_auth: true
   auth_type: "Grafana service account token"
   url: https://github.com/grafana/mcp-grafana
-  stars: 3778
+  stars: 3806
   clients: [claude, claude-code, cursor, vscode]
   tags: [observability, metrics, logs, devops]
   verified: 2026-09-24
@@ -478,7 +479,7 @@
   requires_auth: true
   auth_type: "Elasticsearch API key"
   url: https://github.com/elastic/mcp-server-elasticsearch
-  stars: 745
+  stars: 752
   clients: [claude, claude-code, cursor]
   tags: [search, logs, database]
   verified: 2026-09-24
@@ -496,7 +497,7 @@
   requires_auth: true
   auth_type: "Stripe restricted API key"
   url: https://github.com/stripe/agent-toolkit
-  stars: 2134
+  stars: 2152
   clients: [claude, claude-code, cursor, vscode]
   tags: [payments, business, finance]
   verified: 2026-09-24
@@ -516,7 +517,7 @@
   auth_type: "Figma personal access token"
   url: https://github.com/GLips/Figma-Context-MCP
   docs_url: https://developers.figma.com/docs/figma-mcp-server/
-  stars: 16441
+  stars: 16469
   clients: [claude-code, cursor, vscode, windsurf]
   tags: [design, frontend, ui]
   verified: 2026-09-24
@@ -553,7 +554,7 @@
   requires_auth: true
   auth_type: "Atlassian OAuth"
   url: https://github.com/atlassian/atlassian-mcp-server
-  stars: 1215
+  stars: 1221
   clients: [claude, claude-code, cursor, vscode]
   tags: [issues, docs, enterprise, productivity]
   verified: 2026-09-24
@@ -607,7 +608,7 @@
   requires_auth: true
   auth_type: "Google OAuth 2.0"
   url: https://github.com/taylorwilsdon/google_workspace_mcp
-  stars: 3662
+  stars: 3687
   clients: [claude, claude-code, cursor, vscode]
   tags: [email, calendar, docs, productivity]
   verified: 2026-09-24
@@ -643,7 +644,7 @@
   requires_auth: true
   auth_type: "n8n API key (optional, for live control)"
   url: https://github.com/czlonkowski/n8n-mcp
-  stars: 23392
+  stars: 23438
   clients: [claude, claude-code, cursor, vscode]
   tags: [automation, workflows, low-code]
   verified: 2026-09-24
@@ -679,7 +680,7 @@
   requires_auth: true
   auth_type: "Apify API token"
   url: https://github.com/apify/actors-mcp-server
-  stars: 20847
+  stars: 21836
   clients: [claude, claude-code, cursor, vscode]
   tags: [scraping, automation, data]
   verified: 2026-09-24
@@ -697,7 +698,7 @@
   requires_auth: true
   auth_type: "ElevenLabs API key"
   url: https://github.com/elevenlabs/elevenlabs-mcp
-  stars: 1562
+  stars: 1568
   clients: [claude, claude-code, cursor, vscode]
   tags: [audio, tts, voice-agent]
   verified: 2026-09-24
@@ -732,7 +733,7 @@
   requires_auth: true
   auth_type: "Qdrant API key (cloud)"
   url: https://github.com/qdrant/mcp-server-qdrant
-  stars: 1588
+  stars: 1592
   clients: [claude, claude-code, cursor, vscode]
   tags: [vector, embeddings, memory, rag, essential]
   verified: 2026-09-24
@@ -768,7 +769,7 @@
   requires_auth: true
   auth_type: "Neo4j username/password"
   url: https://github.com/neo4j-contrib/mcp-neo4j
-  stars: 998
+  stars: 1000
   clients: [claude, claude-code, cursor, vscode]
   tags: [graph, database, knowledge-graph]
   verified: 2026-09-24
@@ -786,7 +787,7 @@
   requires_auth: true
   auth_type: "Postgres connection string"
   url: https://github.com/crystaldba/postgres-mcp
-  stars: 3543
+  stars: 3561
   clients: [claude, claude-code, cursor, vscode]
   tags: [database, postgres, sql, essential]
   verified: 2026-09-24
@@ -823,7 +824,7 @@
   requires_auth: true
   auth_type: "MySQL username/password"
   url: https://github.com/designcomputer/mysql_mcp_server
-  stars: 1429
+  stars: 1433
   clients: [claude, claude-code, cursor, vscode]
   tags: [database, mysql, sql]
   verified: 2026-09-24
@@ -844,7 +845,7 @@
   language: typescript
   requires_auth: false
   url: https://github.com/upstash/context7
-  stars: 66417
+  stars: 66774
   clients: [claude, claude-code, cursor, vscode, windsurf, zed, cline]
   tags: [docs, coding, hallucination-fix, essential]
   verified: 2026-09-24
@@ -863,7 +864,7 @@
   requires_auth: true
   auth_type: "Firecrawl API key (free tier available)"
   url: https://github.com/firecrawl/firecrawl-mcp-server
-  stars: 8063
+  stars: 8121
   clients: [claude, claude-code, cursor, vscode, windsurf]
   tags: [scraping, crawling, markdown, research]
   verified: 2026-09-24
@@ -881,7 +882,7 @@
   requires_auth: true
   auth_type: "Exa API key"
   url: https://github.com/exa-labs/exa-mcp-server
-  stars: 5332
+  stars: 5360
   clients: [claude, claude-code, cursor, vscode]
   tags: [search, research, semantic]
   verified: 2026-09-24
@@ -899,7 +900,7 @@
   requires_auth: true
   auth_type: "Tavily API key (1,000 free credits/month)"
   url: https://github.com/tavily-ai/tavily-mcp
-  stars: 2522
+  stars: 2541
   clients: [claude, claude-code, cursor, vscode]
   tags: [search, research, grounding, free-tier]
   verified: 2026-09-24
@@ -917,7 +918,7 @@
   requires_auth: true
   auth_type: "Brave Search API key"
   url: https://github.com/brave/brave-search-mcp-server
-  stars: 1635
+  stars: 1652
   clients: [claude, claude-code, cursor, vscode]
   tags: [search, web, privacy]
   verified: 2026-09-24
@@ -951,7 +952,7 @@
   language: typescript
   requires_auth: false
   url: https://github.com/ref-tools/ref-tools-mcp
-  stars: 1191
+  stars: 1193
   clients: [claude, claude-code, cursor, vscode]
   tags: [docs, search, token-efficient]
   verified: 2026-09-24
@@ -968,7 +969,7 @@
   language: python
   requires_auth: false
   url: https://github.com/nickclyde/duckduckgo-mcp-server
-  stars: 1606
+  stars: 1615
   clients: [claude, claude-code, cursor, vscode]
   tags: [search, no-auth, free]
   verified: 2026-09-24
@@ -986,7 +987,7 @@
   language: python
   requires_auth: false
   url: https://github.com/Rudra-ravi/wikipedia-mcp
-  stars: 315
+  stars: 317
   clients: [claude, claude-code, cursor, vscode]
   tags: [research, knowledge, no-auth]
   verified: 2026-09-24
@@ -1003,7 +1004,7 @@
   language: typescript
   requires_auth: false
   url: https://github.com/anaisbetts/mcp-youtube
-  stars: 555
+  stars: 554
   clients: [claude, claude-code, cursor]
   tags: [video, transcripts, research]
   verified: 2026-09-24
@@ -1020,7 +1021,7 @@
   language: typescript
   requires_auth: false
   url: https://github.com/StevenStavrakis/obsidian-mcp
-  stars: 756
+  stars: 758
   clients: [claude, claude-code, cursor]
   tags: [notes, markdown, knowledge-base, local]
   verified: 2026-09-24
@@ -1042,7 +1043,7 @@
   requires_auth: false
   url: https://github.com/jlowin/fastmcp
   docs_url: https://gofastmcp.com
-  stars: 28985
+  stars: 29072
   clients: [claude, claude-code, cursor, vscode]
   tags: [framework, python, development, essential]
   verified: 2026-09-24
@@ -1078,7 +1079,7 @@
   language: typescript
   requires_auth: false
   url: https://github.com/antvis/mcp-server-chart
-  stars: 4442
+  stars: 4446
   clients: [claude, claude-code, cursor, vscode]
   tags: [visualisation, charts, data]
   verified: 2026-09-24
@@ -1197,7 +1198,7 @@
   auth_type: "Figma account (OAuth)"
   url: https://github.com/figma/mcp-server-guide
   docs_url: https://developers.figma.com/docs/figma-mcp-server/
-  stars: 2631
+  stars: 2649
   clients: [claude-code, cursor, vscode, gemini-cli]
   tags: [design, official, remote, frontend]
   verified: 2026-09-24

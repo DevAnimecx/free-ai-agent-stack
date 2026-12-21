@@ -27,19 +27,19 @@ Every free LLM API, MCP server, agent framework and free-tier database a develop
 
 If a listing says "no credit card", a human verified that. If it says "no longer free", we left it in on purpose — so you stop wasting signups on lists that never update.
 
-> **Free AI agent tools, checked 2026-09-24.** 384 entries · 222 need no credit card · 100% of links verified in the last 30 days.
+> **Free AI agent tools, checked 2026-09-24.** 385 entries · 222 need no credit card · 100% of links verified in the last 30 days.
 
 <!-- STATS:START -->
 | Category | Count | No credit card | Verified <30d | Top pick |
 |---|---:|---:|---:|---|
 | [Free LLM APIs](data/llm-apis.yaml) | 70 | 58 | 0 | Cloudflare Workers AI |
-| [MCP Servers](data/mcp-servers.yaml) | 64 | — | 0 | Context7 |
+| [MCP Servers](data/mcp-servers.yaml) | 65 | — | 1 | Context7 |
 | [Agent Tools](data/agent-tools.yaml) | 82 | 82 | 0 | Aider |
 | [Free Tiers](data/free-tiers.yaml) | 90 | 82 | 0 | Better Auth |
 | [Agent Skills](data/skills.yaml) | 78 | — | 0 | Anthropic Agent Skills |
-| **Total** | **384** | **222** | **0** | — |
+| **Total** | **385** | **222** | **1** | — |
 
-_Auto-generated 2026-10-26T11:48:08+00:00 · link freshness 0.0% verified within 30 days (target 95%)._
+_Auto-generated 2026-12-21T13:45:46+00:00 · link freshness 0.3% verified within 30 days (target 95%)._
 <!-- STATS:END -->
 
 ---
@@ -77,7 +77,7 @@ npx create-next-app@latest && npx vercel --prod   # static + serverless, $0 tier
 ## Table of contents
 
 - [Free LLM APIs](#free-llm-apis) — 70 entries (no credit card required: 58)
-- [MCP servers](#mcp-servers) — 64 entries (copy-paste install commands)
+- [MCP servers](#mcp-servers) — 65 entries (copy-paste install commands)
 - [Agent tools & frameworks](#agent-tools--frameworks) — 82 entries (IDEs, CLIs, orchestrators)
 - [Free-tier infrastructure](#free-tier-infrastructure) — 90 entries (hosting, databases, vector DBs)
 - [Agent skills](#agent-skills) — 78 entries (skill packs and registries)
@@ -143,7 +143,7 @@ The default way to run open models locally — one command to pull, serve and ex
 
 ## MCP servers
 
-64 MCP servers with copy-paste install commands, transport, auth requirements and official-vs-community status. The MCP registry lands in 2026; this list stays useful because it tells you what a server *needs* before you run it. Full list: [`data/mcp-servers.yaml`](data/mcp-servers.yaml).
+65 MCP servers with copy-paste install commands, transport, auth requirements and official-vs-community status. The MCP registry lands in 2026; this list stays useful because it tells you what a server *needs* before you run it. Full list: [`data/mcp-servers.yaml`](data/mcp-servers.yaml).
 
 ### Top picks
 
@@ -177,7 +177,7 @@ Secure local file operations with configurable allow-listed directories — wher
 
 Stores and retrieves memories in a Qdrant collection — vector memory as a tool, paired with Qdrant's free 1GB cluster. → [github.com/qdrant/mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) · [`#qdrant-mcp`](https://devanimecx.github.io/free-ai-agent-stack/mcp-servers#qdrant-mcp)
 
-> **64 entries in total**, including the archived reference servers (`postgres`, `slack`, `puppeteer`, `brave-search`) that most tutorials still tell you to install, each replaced with a maintained alternative. [See the full list](https://devanimecx.github.io/free-ai-agent-stack/mcp-servers) · [raw data](data/mcp-servers.yaml)
+> **65 entries in total**, including the archived reference servers (`postgres`, `slack`, `puppeteer`, `brave-search`) that most tutorials still tell you to install, each replaced with a maintained alternative. [See the full list](https://devanimecx.github.io/free-ai-agent-stack/mcp-servers) · [raw data](data/mcp-servers.yaml)
 
 ---
 
@@ -369,7 +369,7 @@ Yes. The `data/` directory is licensed under [CC BY 4.0](DATA_LICENSE) — you c
 Three steps: fork the repo, add ~12 lines of YAML to the right file, and open a PR. CI validates the schema, checks for duplicate IDs and URLs, and verifies the link is alive. Full instructions in [`CONTRIBUTING.md`](CONTRIBUTING.md). You can also submit via the issue form and a maintainer will turn it into a PR for you.
 
 ### What is an MCP server and why do I need one?
-MCP (Model Context Protocol) is an open standard that lets an AI agent call external tools — read files, query databases, browse the web, write code. Instead of each agent hard-coding its own integrations, MCP servers provide a uniform interface. This catalogue lists 64 MCP servers with copy-paste install commands, so you can give any agent any capability in one line.
+MCP (Model Context Protocol) is an open standard that lets an AI agent call external tools — read files, query databases, browse the web, write code. Instead of each agent hard-coding its own integrations, MCP servers provide a uniform interface. This catalogue lists 65 MCP servers with copy-paste install commands, so you can give any agent any capability in one line.
 
 ---
 
@@ -432,7 +432,7 @@ Adding a resource takes three steps: **fork → add ~12 lines of YAML → open a
 ### Contributors
 
 <!-- CONTRIBUTORS:START -->
-@seed-import (234) @hidden-gems-import (150)
+@seed-import (234) @hidden-gems-import (150) @yushui2022 (1)
 <!-- CONTRIBUTORS:END -->
 
 ## Star history

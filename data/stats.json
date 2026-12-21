@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T23:49:01+00:00",
-  "total": 384,
+  "generated_at": "2026-12-21T13:45:46+00:00",
+  "total": 385,
   "counts": {
     "llm-apis": 70,
-    "mcp-servers": 64,
+    "mcp-servers": 65,
     "agent-tools": 82,
     "free-tiers": 90,
     "skills": 78
@@ -18,19 +18,19 @@
   "total_no_card": 222,
   "fresh_within_7_days": {
     "llm-apis": 0,
-    "mcp-servers": 0,
+    "mcp-servers": 1,
     "agent-tools": 0,
     "free-tiers": 0,
     "skills": 0
   },
   "fresh_within_30_days": {
     "llm-apis": 0,
-    "mcp-servers": 0,
+    "mcp-servers": 1,
     "agent-tools": 0,
     "free-tiers": 0,
     "skills": 0
   },
-  "freshness_pct_30d": 0.0,
+  "freshness_pct_30d": 0.3,
   "statuses": {
     "llm-apis": {
       "active": 62,
@@ -38,27 +38,29 @@
       "deprecated": 6
     },
     "mcp-servers": {
-      "active": 59,
+      "active": 60,
       "degraded": 1,
       "deprecated": 4
     },
     "agent-tools": {
-      "active": 79,
-      "degraded": 1,
-      "broken": 2
+      "active": 78,
+      "broken": 3,
+      "degraded": 1
     },
     "free-tiers": {
       "active": 89,
       "degraded": 1
     },
     "skills": {
-      "active": 77,
-      "deprecated": 1
+      "active": 74,
+      "deprecated": 1,
+      "broken": 3
     }
   },
   "contributors": {
     "seed-import": 234,
-    "hidden-gems-import": 150
+    "hidden-gems-import": 150,
+    "yushui2022": 1
   },
   "top_tags": {
     "hidden-gem": 70,
@@ -66,16 +68,16 @@
     "essential": 44,
     "codex": 39,
     "curated": 39,
-    "local": 32,
+    "local": 33,
     "self-host": 28,
     "rag": 26,
     "coding-agent": 24,
     "devops": 21,
     "no-card": 19,
     "skills": 19,
+    "automation": 17,
     "community": 17,
     "vector": 17,
-    "automation": 16,
     "mcp": 15,
     "vendor": 15,
     "security": 14,
@@ -83,9 +85,9 @@
     "open-source": 12,
     "search": 12,
     "serverless": 12,
+    "browser": 11,
     "clawhub": 11,
-    "database": 11,
-    "design": 11
+    "database": 11
   },
   "deprecated_entries": [
     "llm-apis#openai-api",
