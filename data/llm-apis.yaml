@@ -1254,7 +1254,7 @@
   tags: [no-longer-free, cheap, deprecated]
   verified: 2026-09-24
   verified_by: "@seed-import"
-  status: deprecated
+  status: active
   notes: "DeepSeek weights are open — run V4-Flash locally for free rather than paying the API."
 
 - id: together-ai
