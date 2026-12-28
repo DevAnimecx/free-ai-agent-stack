@@ -1209,3 +1209,21 @@
     - "Free to connect on Figma's free Starter plan, but that plan and View or Collab seats on paid plans are capped at 6 tool calls per month. Dev and Full seats on paid plans get Tier 1 REST API limits instead. This is a real free allowance, not a generous one — the Studio plan at $16/month is what most people will need for daily use."
     - "Writing to the canvas is free during the beta, and Figma has said it will become a usage-based paid feature. Assume it will not stay free."
     - "Also installable as Claude Code and Cursor plugins and as a Gemini CLI extension, which bundle the server config together with the Figma skill pack below."
+
+- id: healthvietnam-mcp
+  name: Health Vietnam MCP
+  maintainer: Health Vietnam
+  description: "Read-only medical knowledge search and 16 core WHO Asia-Pacific clinical, lab, and nutrition calculators across 8 languages, served over zero-auth Streamable HTTP."
+  install: "claude mcp add --transport http healthvietnam https://healthvietnam.com/mcp"
+  transport: [http]
+  official: true
+  tools_exposed: 11
+  requires_auth: false
+  url: https://github.com/healthvietnam/healthvietnam.com
+  docs_url: https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp
+  clients: [claude, claude-code, cursor, vscode, windsurf, zed, cline, gemini-cli, codex]
+  tags: [healthcare, medical, nutrition, calculators, remote, open-data]
+  verified: 2026-12-18
+  verified_by: "@pluginmd"
+  status: active
+  notes: "Public hosted Streamable HTTP endpoint (https://healthvietnam.com/mcp) exposing 11 read-only JSON-RPC tools with zero auth or card; pairs with 5 CC-BY-4.0 SKILL.md files and a 15-language directory."
