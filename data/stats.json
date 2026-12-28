@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:45:46+00:00",
+  "generated_at": "2026-12-28T15:01:53+00:00",
   "total": 385,
   "counts": {
     "llm-apis": 70,
@@ -18,7 +18,7 @@
   "total_no_card": 222,
   "fresh_within_7_days": {
     "llm-apis": 0,
-    "mcp-servers": 1,
+    "mcp-servers": 0,
     "agent-tools": 0,
     "free-tiers": 0,
     "skills": 0
@@ -33,9 +33,9 @@
   "freshness_pct_30d": 0.3,
   "statuses": {
     "llm-apis": {
-      "active": 62,
+      "active": 63,
       "degraded": 2,
-      "deprecated": 6
+      "deprecated": 5
     },
     "mcp-servers": {
       "active": 60,
@@ -93,7 +93,6 @@
     "llm-apis#openai-api",
     "llm-apis#anthropic-claude-api",
     "llm-apis#xai-grok-api",
-    "llm-apis#deepseek-api",
     "llm-apis#together-ai",
     "llm-apis#perplexity-api",
     "mcp-servers#puppeteer-mcp",
