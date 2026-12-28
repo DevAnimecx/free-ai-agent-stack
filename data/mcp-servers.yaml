@@ -1209,3 +1209,23 @@
     - "Free to connect on Figma's free Starter plan, but that plan and View or Collab seats on paid plans are capped at 6 tool calls per month. Dev and Full seats on paid plans get Tier 1 REST API limits instead. This is a real free allowance, not a generous one — the Studio plan at $16/month is what most people will need for daily use."
     - "Writing to the canvas is free during the beta, and Figma has said it will become a usage-based paid feature. Assume it will not stay free."
     - "Also installable as Claude Code and Cursor plugins and as a Gemini CLI extension, which bundle the server config together with the Figma skill pack below."
+
+- id: zipline-mcp
+  name: Zipline MCP
+  maintainer: Zipline
+  description: "Shows an agent the GitHub Actions jobs that ran on Zipline's hosted runners: it reads their logs, reruns or cancels them and looks up what each run cost."
+  install: "claude mcp add --transport http zipline https://zipline.fast/mcp"
+  transport: [http]
+  official: true
+  requires_auth: true
+  auth_type: "Zipline account, GitHub sign-in (OAuth)"
+  url: https://zipline.fast/docs/mcp
+  clients: [claude, claude-code, cursor, codex]
+  tags: [ci, github-actions, devops, official, remote]
+  verified: 2026-12-28
+  verified_by: "@shmuelhizmi"
+  status: active
+  notes:
+    - "A hosted remote server rather than a package: https://zipline.fast/mcp answers 401 until you sign in."
+    - "Covers only jobs that run on Zipline (Linux x86-64). 12,000 vCPU-minutes a month are free without a card, then $0.001 per vCPU-minute."
+    - "By default an agent may read logs, rerun jobs, cancel runs and delete caches and disks. Everything else stays off until the account owner turns it on."
