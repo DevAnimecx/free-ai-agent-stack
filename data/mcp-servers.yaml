@@ -1229,3 +1229,23 @@
     - "A hosted remote server rather than a package: https://zipline.fast/mcp answers 401 until you sign in."
     - "Covers only jobs that run on Zipline (Linux x86-64). 12,000 vCPU-minutes a month are free without a card, then $0.001 per vCPU-minute."
     - "By default an agent may read logs, rerun jobs, cancel runs and delete caches and disks. Everything else stays off until the account owner turns it on."
+
+- id: martllm-prices-mcp
+  name: MartLLM Prices MCP
+  maintainer: MartLLM
+  description: "Lets an agent find AI video, picture, music, speech and chat models, read each one's price and options, and price a request before anything is made, with no key or account."
+  install: "claude mcp add --transport http martllm-prices https://api.martllm.com/mcp/public"
+  transport: [http]
+  official: true
+  requires_auth: false
+  auth_type: none
+  tools_exposed: 3
+  url: https://martllm.com/docs/mcp
+  clients: [claude, claude-code, cursor, codex]
+  tags: [ai-models, pricing, media, official, remote]
+  verified: 2026-12-30
+  verified_by: "@al-global-tech"
+  status: active
+  notes:
+    - "A hosted remote server rather than a package: https://api.martllm.com/mcp/public answers tools/list and tool calls with no key. The tools are list_models, get_model and quote."
+    - "Read-only and free: it cannot make anything or spend money. Making videos, pictures or audio uses MartLLM's signed-in server (https://api.martllm.com/mcp/connect), which needs an account with prepaid credit."
