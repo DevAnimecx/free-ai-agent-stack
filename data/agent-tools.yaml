@@ -1003,7 +1003,7 @@
   tags: [gui-agent, computer-use, desktop, multimodal, hidden-gem]
   verified: 2026-09-24
   verified_by: "@hidden-gems-import"
-  status: active
+  status: broken
   notes: "One of the few computer-use stacks with real industrial backing and a permissive licence. A GUI agent that can click anything on your screen is a large security decision — run it in a VM or on a spare machine."
 
 - id: open-cowork
